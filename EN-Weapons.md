@@ -55,7 +55,7 @@ Maces are heavy melee weapons.
 Unlike the vanilla Mace, these weapons use a three-hit combo system, ending with a powerful area attack.
 MC Augmented introduces two variants: Spiked Mace and Sun's Grace.
 
-## Spiked Mace
+### Spiked Mace
 
 The Spiked Mace is a heavy melee weapon designed around timed attacks and powerful finishing strikes.
 
@@ -82,7 +82,7 @@ The Spiked Mace supports several enchantments, including Density, Breach, Knockb
 Density increases the damage of the third combo hit.
 Unlike vanilla weapon compatibility rules, Density can be combined with one of the supported damage specializations using an Anvil.
 
-## Sun's Grace
+### Sun's Grace
 
 Sun's Grace is a unique variant of the Spiked Mace, designed to be especially effective against undead enemies.
 
