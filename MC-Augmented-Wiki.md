@@ -1,4 +1,4 @@
-Welcome to the MC Augmented Wiki!
+## Welcome to the MC Augmented Wiki!
 
 This is the official wiki and project archive for MC Augmented.
 
@@ -11,7 +11,7 @@ Supported Minecraft Version: 1.21.1 (NeoForge)
 Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mc-augmented)
 
 
-Добро пожаловать в Wiki MC Augmented!
+## Добро пожаловать в Wiki MC Augmented!
 
 Это официальная Wiki и архив проекта MC Augmented.
 
